@@ -102,6 +102,8 @@ npx playwright install-deps chromium
 
 ![报表示例](screenshot.jpg)
 
-## License
+## 许可
 
-[MIT](LICENSE)
+自本次变更起，Clove. 对插件的原创改动和文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。原作者 [huanxherta](https://github.com/huanxherta) 的脚本保留原有权利和授权条件。
+
+此前按 MIT 发布的版本仍适用[原 MIT 许可](LICENSES/MIT-previous.txt)。
